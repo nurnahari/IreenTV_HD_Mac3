@@ -1,0 +1,2 @@
+BASE_URL=http://main.light-ott.net/play/live.php
+MAC_ADDRESS=00:1A:79:B6:29:EB
