@@ -15,6 +15,16 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/A_SP
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/A_SPORTS_HD.m3u8
 #EXTINF:-1,B4U MUSIC HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/B4U_MUSIC_HD.m3u8
+#EXTINF:-1,BEIN MOVIES ACTION 2 HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN_MOVIES_ACTION_2_HD.m3u8
+#EXTINF:-1,BEIN MOVIES PREMIER 1 HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN_MOVIES_PREMIER_1_HD.m3u8
+#EXTINF:-1,BEIN SPORTS 1 FR FHD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN_SPORTS_1_FR_FHD.m3u8
+#EXTINF:-1,BEIN SPORTS 2 FR FHD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN_SPORTS_2_FR_FHD.m3u8
+#EXTINF:-1,BEIN SPORTS 3 FR FHD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN_SPORTS_3_FR_FHD.m3u8
 #EXTINF:-1,COLORS BANGLA FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/COLORS_BANGLA_FHD.m3u8
 #EXTINF:-1,COLORS BANGLA HD
@@ -27,6 +37,12 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/COLO
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/COLORS_INFINITY_HD.m3u8
 #EXTINF:-1,CRICBUZZ HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/CRICBUZZ_HD.m3u8
+#EXTINF:-1,DAZN 1 HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_1_HD.m3u8
+#EXTINF:-1,DAZN 2 HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_2_HD.m3u8
+#EXTINF:-1,DAZN 3 HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_3_HD.m3u8
 #EXTINF:-1,DISCOVERY ENGLISH
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DISCOVERY_ENGLISH.m3u8
 #EXTINF:-1,DISCOVERY HINDI
@@ -75,10 +91,28 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/POGO
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/PTV_SPORTS_FHD.m3u8
 #EXTINF:-1,PTV SPORTS HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/PTV_SPORTS_HD.m3u8
+#EXTINF:-1,Premiere Sports 1 UK
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/Premiere_Sports_1_UK.m3u8
+#EXTINF:-1,Premiere Sports 2 UK
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/Premiere_Sports_2_UK.m3u8
 #EXTINF:-1,SANGEET BANGLA HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SANGEET_BANGLA_HD.m3u8
+#EXTINF:-1,SKY CINEMA ACTION HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_ACTION_HD.m3u8
+#EXTINF:-1,SKY CINEMA ATLANTIC HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_ATLANTIC_HD.m3u8
+#EXTINF:-1,SKY CINEMA PREMIER HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_PREMIER_HD.m3u8
+#EXTINF:-1,SKY CINEMA THRILLER HD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_THRILLER_HD.m3u8
 #EXTINF:-1,SKY SPORTS CRICKET HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_CRICKET_HD.m3u8
+#EXTINF:-1,SKY SPORTS FOOTBALL FHD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_FOOTBALL_FHD.m3u8
+#EXTINF:-1,SKY SPORTS MAIN EVENT FHD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_MAIN_EVENT_FHD.m3u8
+#EXTINF:-1,SKY SPORTS MIX FHD
+https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_MIX_FHD.m3u8
 #EXTINF:-1,SKY SPORTS NZ 1 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_1_HD.m3u8
 #EXTINF:-1,SKY SPORTS NZ 2 HD
