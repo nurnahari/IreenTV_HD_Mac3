@@ -23,9 +23,9 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/COLO
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/COLORS_INFINITY_HD.m3u8
 #EXTINF:-1 tvg-id="CRICBUZZ_HD" tvg-name="CRICBUZZ HD" tvg-logo="" group-title="Entertainment",CRICBUZZ HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/CRICBUZZ_HD.m3u8
-#EXTINF:-1 tvg-id="Discovery.de" tvg-name="DISCOVERY ENGLISH" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/discovery.svg" group-title="Entertainment",DISCOVERY ENGLISH
+#EXTINF:-1 tvg-id="Discovery.de" tvg-name="DISCOVERY ENGLISH" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DISCOVERY_HINDI.png" group-title="Entertainment",DISCOVERY ENGLISH
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DISCOVERY_ENGLISH.m3u8
-#EXTINF:-1 tvg-id="Discovery.de" tvg-name="DISCOVERY HINDI" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/discovery.svg" group-title="Entertainment",DISCOVERY HINDI
+#EXTINF:-1 tvg-id="Discovery.de" tvg-name="DISCOVERY HINDI" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DISCOVERY_HINDI.png" group-title="Entertainment",DISCOVERY HINDI
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DISCOVERY_HINDI.m3u8
 #EXTINF:-1 tvg-id="HumTV.pk" tvg-name="HUM TV FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/hum_tv.png" group-title="Entertainment",HUM TV FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/HUM_TV_FHD.m3u8
@@ -35,7 +35,7 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/HUM_
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/M%2B_LA_LIGA_FHD.m3u8
 #EXTINF:-1 tvg-id="M+_LA_LIGA_HD" tvg-name="M+ LA LIGA HD" tvg-logo="" group-title="Entertainment",M+ LA LIGA HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/M%2B_LA_LIGA_HD.m3u8
-#EXTINF:-1 tvg-id="MINIPLEX_HD" tvg-name="MINIPLEX HD" tvg-logo="" group-title="Entertainment",MINIPLEX HD
+#EXTINF:-1 tvg-id="MINIPLEX_HD" tvg-name="MINIPLEX HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/MINIPLEX_HD.png" group-title="Entertainment",MINIPLEX HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/MINIPLEX_HD.m3u8
 #EXTINF:-1 tvg-id="SonySAB.in" tvg-name="SONY SAB HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sony_sab.png" group-title="Entertainment",SONY SAB HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SONY_SAB_HD.m3u8
@@ -59,9 +59,9 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/ZEE_
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/ZEE_TV_HD.m3u8
 #EXTINF:-1 tvg-id="AbuSurraTV.ly" tvg-name="&TV HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/tv.png" group-title="General",&TV HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/%26TV_HD.m3u8
-#EXTINF:-1 tvg-id="DisneyChannel.ru" tvg-name="DISNEY HINDI" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/disney.png" group-title="Kids",DISNEY HINDI
+#EXTINF:-1 tvg-id="DisneyChannel.ru" tvg-name="DISNEY HINDI" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DISNEY_HINDI.webp" group-title="Kids",DISNEY HINDI
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DISNEY_HINDI.m3u8
-#EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="NICK HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/nick.png" group-title="Kids",NICK HD
+#EXTINF:-1 tvg-id="Nickelodeon.br" tvg-name="NICK HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/NICK_HD.png" group-title="Kids",NICK HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/NICK_HD.m3u8
 #EXTINF:-1 tvg-id="POGO_KIDS" tvg-name="POGO KIDS" tvg-logo="" group-title="Kids",POGO KIDS
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/POGO_KIDS.m3u8
@@ -85,17 +85,17 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/MNX_
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_ACTION_FHD.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaAction.de" tvg-name="SKY CINEMA ACTION HD" tvg-logo="" group-title="Movies",SKY CINEMA ACTION HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_ACTION_HD.m3u8
-#EXTINF:-1 tvg-id="SKY_CINEMA_ATLANTIC_FHD" tvg-name="SKY CINEMA ATLANTIC FHD" tvg-logo="" group-title="Movies",SKY CINEMA ATLANTIC FHD
+#EXTINF:-1 tvg-id="SKY_CINEMA_ATLANTIC_FHD" tvg-name="SKY CINEMA ATLANTIC FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_CINEMA_ATLANTIC_FHD.png" group-title="Movies",SKY CINEMA ATLANTIC FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_ATLANTIC_FHD.m3u8
-#EXTINF:-1 tvg-id="SKY_CINEMA_ATLANTIC_HD" tvg-name="SKY CINEMA ATLANTIC HD" tvg-logo="" group-title="Movies",SKY CINEMA ATLANTIC HD
+#EXTINF:-1 tvg-id="SKY_CINEMA_ATLANTIC_HD" tvg-name="SKY CINEMA ATLANTIC HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_CINEMA_ATLANTIC_FHD.png" group-title="Movies",SKY CINEMA ATLANTIC HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_ATLANTIC_HD.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaPremiere.uk" tvg-name="SKY CINEMA PREMIER FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_cinema_premier.png" group-title="Movies",SKY CINEMA PREMIER FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_PREMIER_FHD.m3u8
 #EXTINF:-1 tvg-id="SkyCinemaPremiere.uk" tvg-name="SKY CINEMA PREMIER HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_cinema_premier.png" group-title="Movies",SKY CINEMA PREMIER HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_PREMIER_HD.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaThriller.de" tvg-name="SKY CINEMA THRILLER FHD" tvg-logo="" group-title="Movies",SKY CINEMA THRILLER FHD
+#EXTINF:-1 tvg-id="SkyCinemaThriller.de" tvg-name="SKY CINEMA THRILLER FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_CINEMA_THRILLER_FHD.png" group-title="Movies",SKY CINEMA THRILLER FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_THRILLER_FHD.m3u8
-#EXTINF:-1 tvg-id="SkyCinemaThriller.de" tvg-name="SKY CINEMA THRILLER HD" tvg-logo="" group-title="Movies",SKY CINEMA THRILLER HD
+#EXTINF:-1 tvg-id="SkyCinemaThriller.de" tvg-name="SKY CINEMA THRILLER HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_CINEMA_THRILLER_FHD.png" group-title="Movies",SKY CINEMA THRILLER HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_CINEMA_THRILLER_HD.m3u8
 #EXTINF:-1 tvg-id="SonyMax.in" tvg-name="SONY MAX HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sony_max.png" group-title="Movies",SONY MAX HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SONY_MAX_HD.m3u8
@@ -129,7 +129,7 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SANG
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SUN_MUSIC_HD.m3u8
 #EXTINF:-1 tvg-id="StarBharat.in" tvg-name="STAR BHARAT HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/star_bharat.png" group-title="News",STAR BHARAT HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/STAR_BHARAT_HD.m3u8
-#EXTINF:-1 tvg-id="StarPlus.al" tvg-name="STAR PLUS HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/star_plus.png" group-title="News",STAR PLUS HD
+#EXTINF:-1 tvg-id="StarPlus.al" tvg-name="STAR PLUS HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/STAR_PLUS_HD.png" group-title="News",STAR PLUS HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/STAR_PLUS_HD.m3u8
 #EXTINF:-1 tvg-id="ASports.pk" tvg-name="A SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/a_sport.png" group-title="Sports",A SPORTS FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/A_SPORTS_FHD.m3u8
@@ -141,15 +141,15 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN_SPORTS_2_FR_FHD.m3u8
 #EXTINF:-1 tvg-id="BEIN_SPORTS_3_FR_FHD" tvg-name="BEIN SPORTS 3 FR FHD" tvg-logo="" group-title="Sports",BEIN SPORTS 3 FR FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/BEIN_SPORTS_3_FR_FHD.m3u8
-#EXTINF:-1 tvg-id="DAZN1.uk" tvg-name="DAZN 1 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/dazn_1.png" group-title="Sports",DAZN 1 HD
+#EXTINF:-1 tvg-id="DAZN1.uk" tvg-name="DAZN 1 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DAZN_1.png" group-title="Sports",DAZN 1 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_1_HD.m3u8
-#EXTINF:-1 tvg-id="DAZN2.uk" tvg-name="DAZN 2 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/dazn_2.png" group-title="Sports",DAZN 2 HD
+#EXTINF:-1 tvg-id="DAZN2.uk" tvg-name="DAZN 2 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DAZN_2.png" group-title="Sports",DAZN 2 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_2_HD.m3u8
-#EXTINF:-1 tvg-id="DAZN3.uk" tvg-name="DAZN 3 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/dazn_3.png" group-title="Sports",DAZN 3 HD
+#EXTINF:-1 tvg-id="DAZN3.uk" tvg-name="DAZN 3 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DAZN_3.png" group-title="Sports",DAZN 3 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_3_HD.m3u8
-#EXTINF:-1 tvg-id="DAZNLaLiga.uk" tvg-name="DAZN LA LIGA FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/dazn_la_liga.png" group-title="Sports",DAZN LA LIGA FHD
+#EXTINF:-1 tvg-id="DAZNLaLiga.uk" tvg-name="DAZN LA LIGA FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DAZN_LA_LIGA_FHD.png" group-title="Sports",DAZN LA LIGA FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_LA_LIGA_FHD.m3u8
-#EXTINF:-1 tvg-id="DAZNLaLiga.uk" tvg-name="DAZN LA LIGA HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/dazn_la_liga.png" group-title="Sports",DAZN LA LIGA HD
+#EXTINF:-1 tvg-id="DAZNLaLiga.uk" tvg-name="DAZN LA LIGA HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/DAZN_LA_LIGA_FHD.png" group-title="Sports",DAZN LA LIGA HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/DAZN_LA_LIGA_HD.m3u8
 #EXTINF:-1 tvg-id="ESPN.au" tvg-name="ESPN" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/espn.png" group-title="Sports",ESPN
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/ESPN.m3u8
@@ -169,13 +169,13 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/ESPN
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/ESPN_FHD.m3u8
 #EXTINF:-1 tvg-id="Eurosport.fr" tvg-name="EUROSPORTS HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/eurosports.png" group-title="Sports",EUROSPORTS HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/EUROSPORTS_HD.m3u8
-#EXTINF:-1 tvg-id="FOX_CRICKET_501_FHD" tvg-name="FOX CRICKET 501 FHD" tvg-logo="" group-title="Sports",FOX CRICKET 501 FHD
+#EXTINF:-1 tvg-id="FOX_CRICKET_501_FHD" tvg-name="FOX CRICKET 501 FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/FOX_CRICKET_501_FHD.png" group-title="Sports",FOX CRICKET 501 FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/FOX_CRICKET_501_FHD.m3u8
-#EXTINF:-1 tvg-id="GeoSuper.pk" tvg-name="GEO SUPER HD" tvg-logo="" group-title="Sports",GEO SUPER HD
+#EXTINF:-1 tvg-id="GeoSuper.pk" tvg-name="GEO SUPER HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/geo_super.png" group-title="Sports",GEO SUPER HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/GEO_SUPER_HD.m3u8
-#EXTINF:-1 tvg-id="LaLigaHypermotion.es" tvg-name="LA LIGA HYPERMOTION  FHD" tvg-logo="" group-title="Sports",LA LIGA HYPERMOTION  FHD
+#EXTINF:-1 tvg-id="LaLigaHypermotion.es" tvg-name="LA LIGA HYPERMOTION  FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/LA_LIGA_HYPERMOTION%20_FHD.png" group-title="Sports",LA LIGA HYPERMOTION  FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/LA_LIGA_HYPERMOTION%20_FHD.m3u8
-#EXTINF:-1 tvg-id="LaLigaHypermotion.es" tvg-name="LA LIGA HYPERMOTION  HD" tvg-logo="" group-title="Sports",LA LIGA HYPERMOTION  HD
+#EXTINF:-1 tvg-id="LaLigaHypermotion.es" tvg-name="LA LIGA HYPERMOTION  HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/LA_LIGA_HYPERMOTION%20_FHD.png" group-title="Sports",LA LIGA HYPERMOTION  HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/LA_LIGA_HYPERMOTION%20_HD.m3u8
 #EXTINF:-1 tvg-id="PTVSports.pk" tvg-name="PTV SPORTS FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/ptv_sport.png" group-title="Sports",PTV SPORTS FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/PTV_SPORTS_FHD.m3u8
@@ -187,21 +187,21 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/Prem
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/Premiere_Sports_2_UK.m3u8
 #EXTINF:-1 tvg-id="SkySportsCricket.ie" tvg-name="SKY SPORTS CRICKET HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_cricket.png" group-title="Sports",SKY SPORTS CRICKET HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_CRICKET_HD.m3u8
-#EXTINF:-1 tvg-id="SkySportFootball.it" tvg-name="SKY SPORTS FOOTBALL FHD" tvg-logo="" group-title="Sports",SKY SPORTS FOOTBALL FHD
+#EXTINF:-1 tvg-id="SkySportFootball.it" tvg-name="SKY SPORTS FOOTBALL FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_football.png" group-title="Sports",SKY SPORTS FOOTBALL FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_FOOTBALL_FHD.m3u8
 #EXTINF:-1 tvg-id="SkySportsMainEvent.ie" tvg-name="SKY SPORTS MAIN EVENT FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_main_event.png" group-title="Sports",SKY SPORTS MAIN EVENT FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_MAIN_EVENT_FHD.m3u8
 #EXTINF:-1 tvg-id="SkySportMix.de" tvg-name="SKY SPORTS MIX FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_mix.png" group-title="Sports",SKY SPORTS MIX FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_MIX_FHD.m3u8
-#EXTINF:-1 tvg-id="SkySport1.de" tvg-name="SKY SPORTS NZ 1 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_1.png" group-title="Sports",SKY SPORTS NZ 1 HD
+#EXTINF:-1 tvg-id="SkySport1.de" tvg-name="SKY SPORTS NZ 1 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_SPORTS_NZ_1_HD.png" group-title="Sports",SKY SPORTS NZ 1 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_1_HD.m3u8
-#EXTINF:-1 tvg-id="SkySport2.de" tvg-name="SKY SPORTS NZ 2 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_2.png" group-title="Sports",SKY SPORTS NZ 2 HD
+#EXTINF:-1 tvg-id="SkySport2.de" tvg-name="SKY SPORTS NZ 2 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_SPORTS_NZ_2_HD.png" group-title="Sports",SKY SPORTS NZ 2 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_2_HD.m3u8
-#EXTINF:-1 tvg-id="SkySport3.de" tvg-name="SKY SPORTS NZ 3 HD" tvg-logo="" group-title="Sports",SKY SPORTS NZ 3 HD
+#EXTINF:-1 tvg-id="SkySport3.de" tvg-name="SKY SPORTS NZ 3 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_SPORTS_NZ_3_HD.png" group-title="Sports",SKY SPORTS NZ 3 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_3_HD.m3u8
-#EXTINF:-1 tvg-id="SkySport4.de" tvg-name="SKY SPORTS NZ 4 HD" tvg-logo="" group-title="Sports",SKY SPORTS NZ 4 HD
+#EXTINF:-1 tvg-id="SkySport4.de" tvg-name="SKY SPORTS NZ 4 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_SPORTS_NZ_4_HD.png" group-title="Sports",SKY SPORTS NZ 4 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_4_HD.m3u8
-#EXTINF:-1 tvg-id="SkySport5.de" tvg-name="SKY SPORTS NZ 5 HD" tvg-logo="" group-title="Sports",SKY SPORTS NZ 5 HD
+#EXTINF:-1 tvg-id="SkySport5.de" tvg-name="SKY SPORTS NZ 5 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/SKY_SPORTS_NZ_5_HD.png" group-title="Sports",SKY SPORTS NZ 5 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_5_HD.m3u8
 #EXTINF:-1 tvg-id="SkySport6.de" tvg-name="SKY SPORTS NZ 6 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_6.png" group-title="Sports",SKY SPORTS NZ 6 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_6_HD.m3u8
@@ -213,7 +213,7 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_NZ_9_HD.m3u8
 #EXTINF:-1 tvg-id="SkySportPremierLeague.de" tvg-name="SKY SPORTS PREMIER LEAGUE FHD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sky_sport_premier_league.png" group-title="Sports",SKY SPORTS PREMIER LEAGUE FHD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/SKY_SPORTS_PREMIER_LEAGUE_FHD.m3u8
-#EXTINF:-1 tvg-id="StarSports1.in" tvg-name="STAR SPORTS 1 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/star_sport_1.png" group-title="Sports",STAR SPORTS 1 HD
+#EXTINF:-1 tvg-id="StarSports1.in" tvg-name="STAR SPORTS 1 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/STAR_SPORTS_1_HD.png" group-title="Sports",STAR SPORTS 1 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/STAR_SPORTS_1_HD.m3u8
 #EXTINF:-1 tvg-id="StarSports.cn" tvg-name="STAR SPORTS 2 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/star_sport_2.png" group-title="Sports",STAR SPORTS 2 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/STAR_SPORTS_2_HD.m3u8
@@ -233,13 +233,13 @@ https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/Sony
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/Sony_Ten_Sports_3_HD.m3u8
 #EXTINF:-1 tvg-id="SonySportsTen5.in" tvg-name="Sony Ten Sports 5 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/sony_ten_sport_5.png" group-title="Sports",Sony Ten Sports 5 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/Sony_Ten_Sports_5_HD.m3u8
-#EXTINF:-1 tvg-id="CTSport.cz" tvg-name="T SPORTS HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/t_sport.png" group-title="Sports",T SPORTS HD
+#EXTINF:-1 tvg-id="CTSport.cz" tvg-name="T SPORTS HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/T_sports_hd.png" group-title="Sports",T SPORTS HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/T_SPORTS_HD.m3u8
-#EXTINF:-1 tvg-id="SonySportsTen1.in" tvg-name="TEN SPORTS HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/ten_sport.png" group-title="Sports",TEN SPORTS HD
+#EXTINF:-1 tvg-id="SonySportsTen1.in" tvg-name="TEN SPORTS HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/TEN_SPORTS_HD.png" group-title="Sports",TEN SPORTS HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/TEN_SPORTS_HD.m3u8
 #EXTINF:-1 tvg-id="Unite8Sports1.in" tvg-name="UNITE8 SPORTS 1 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/unite8_sport_1.webp" group-title="Sports",UNITE8 SPORTS 1 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/UNITE8_SPORTS_1_HD.m3u8
 #EXTINF:-1 tvg-id="Unite8Sports2.in" tvg-name="UNITE8 SPORTS 2 HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/unite8_sport_2.webp" group-title="Sports",UNITE8 SPORTS 2 HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/UNITE8_SPORTS_2_HD.m3u8
-#EXTINF:-1 tvg-id="WILLOW_CRICKET_HD" tvg-name="WILLOW CRICKET HD" tvg-logo="" group-title="Sports",WILLOW CRICKET HD
+#EXTINF:-1 tvg-id="WILLOW_CRICKET_HD" tvg-name="WILLOW CRICKET HD" tvg-logo="https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/logos/WILLOW_CRICKET_HD.png" group-title="Sports",WILLOW CRICKET HD
 https://raw.githubusercontent.com/nurnahari/IreenTV_HD_Mac3/refs/heads/main/WILLOW_CRICKET_HD.m3u8
