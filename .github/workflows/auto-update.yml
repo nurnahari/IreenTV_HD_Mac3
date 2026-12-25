@@ -9,6 +9,7 @@ on:
       - '*.m3u8'
       - 'logos/**'
       - 'manual_logos/**'
+      - '.github/workflows/auto-update.yml'
   workflow_dispatch:
     inputs:
       base_url:
@@ -234,12 +235,10 @@ jobs:
               return best_rec if best_score >= 0.90 else None
 
           def find_channel_match(stem):
-              # Tier 1: Keep language/region (e.g. Sangeet Bangla, ATN Bangla)
               q1 = strip_quality(stem)
               rec = match_query(q1)
               if rec:
                   return rec, False
-              # Tier 2: Strip region/language/put tags (e.g. Discovery Hindi -> Discovery, Sky Sports NZ 1 -> Sky Sport 1)
               q2 = strip_all_tags(stem)
               if q2 and q2 != q1:
                   rec = match_query(q2)
@@ -248,9 +247,20 @@ jobs:
               return None, False
 
           def guess_category(name_str, db_cats):
-              if db_cats:
-                  return db_cats[0].capitalize()
               low = name_str.lower()
+              # Force Entertainment for Star Bharat, Star Plus & similar channels
+              if any(k in low for k in [
+                  "star bharat", "star plus", "starplus", "star jalsha",
+                  "star utsav", "zee tv", "zee bangla", "colors",
+                  "sony sab", "sony pal", "&tv", "dangal"
+              ]) and "news" not in low:
+                  return "Entertainment"
+
+              if db_cats:
+                  if db_cats[0].lower() == "news" and len(db_cats) > 1 and "news" not in low:
+                      return db_cats[1].capitalize()
+                  return db_cats[0].capitalize()
+
               if any(k in low for k in ["sport", "cricket", "football", "soccer", "espn", "ten ", "sony six", "t sports", "gtv", "willow", "fox sports", "bein", "dazn"]):
                   return "Sports"
               if any(k in low for k in ["news", "bbc", "cnn", "jazeera", "somoy", "jamuna", "ekattor", "independent", "dbc", "news24", "71"]):
@@ -302,7 +312,6 @@ jobs:
                   with open(local_path, "wb") as lf:
                       lf.write(data)
 
-                  # Register immediately so all variants in the same run share this single file
                   ck = compact_key(safe_name)
                   auto_t1[ck] = local_path
                   auto_t2[ck] = local_path
