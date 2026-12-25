@@ -254,8 +254,8 @@ jobs:
 
               # 1. Sports (highest priority)
               if match_kw([
-                  r"sports?", r"cricket", r"football", r"soccer", r"espn", r"willow",
-                  r"bein", r"dazn", r"ten\s*[1-5]", r"ten\s*cricket", r"ten\s*sports?",
+                  r"sports?", r"cricket", r"cricbuzz", r"football", r"soccer", r"espn", r"willow",
+                  r"bein", r"dazn", r"la\s*liga", r"laliga", r"ten\s*[1-5]", r"ten\s*cricket", r"ten\s*sports?",
                   r"sony\s*ten", r"geo\s*super", r"eurosport", r"supersport",
                   r"setanta", r"ufc", r"wwe", r"nba", r"nfl", r"nhl", r"mlb",
                   r"f1", r"formula\s*1", r"golf", r"tennis", r"racing", r"arena"
@@ -265,9 +265,9 @@ jobs:
               ]):
                   return "Sports"
 
-              # 2. Movies (checked BEFORE Entertainment so Colors Cineplex, Star Gold, etc. go to Movies)
+              # 2. Movies
               if "news" not in low and (match_kw([
-                  r"movies?", r"cinema", r"cineplex", r"hbo", r"cinemax", r"flix",
+                  r"movies?", r"cinema", r"cineplex", r"miniplex", r"xplor", r"hbo", r"cinemax", r"flix",
                   r"filmy", r"bollywood", r"hollywood", r"mnx", r"showtime", r"starz",
                   r"paramount", r"amc", r"tcm", r"talkies", r"action", r"pictures?",
                   r"goldmines", r"romedy"
