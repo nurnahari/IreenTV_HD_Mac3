@@ -1,4 +1,4 @@
-name: Auto Update M3U8 & Rebuild Playlist
+name: Auto Update M3U8, Logos & Rebuild Playlist
 
 on:
   push:
@@ -22,7 +22,7 @@ permissions:
   contents: write
 
 jobs:
-  update-streams:
+  update-all:
     if: github.event_name == 'workflow_dispatch' || !contains(github.event.head_commit.message, '[skip ci]')
     runs-on: ubuntu-latest
 
@@ -30,7 +30,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Update M3U8 files and build playlist.m3u
+      - name: Update Streams, Download Logos & Build Playlist
         env:
           INPUT_URL: ${{ github.event.inputs.base_url }}
           INPUT_MAC: ${{ github.event.inputs.mac_address }}
@@ -41,11 +41,14 @@ jobs:
           import os
           import glob
           import re
-          from urllib.parse import quote
+          import json
+          import difflib
+          import urllib.request
+          from urllib.parse import quote, urlparse
 
+          # 1. Read config.txt
           config_file = "config.txt"
           config = {}
-
           if os.path.exists(config_file):
               with open(config_file, "r", encoding="utf-8") as f:
                   for line in f:
@@ -61,18 +64,152 @@ jobs:
           mac_addr = input_mac or config.get("MAC_ADDRESS", "")
 
           if not base_url or not mac_addr:
-              raise ValueError("BASE_URL বা MAC_ADDRESS পাওয়া যায়নি! অনুগ্রহ করে config.txt চেক করুন।")
+              raise ValueError("BASE_URL বা MAC_ADDRESS পাওয়া যায়নি!")
 
-          # workflow_dispatch দিয়ে নতুন কিছু দিলে config.txt-ও আপডেট রাখবে
           with open(config_file, "w", encoding="utf-8") as f:
               f.write(f"BASE_URL={base_url}\n")
               f.write(f"MAC_ADDRESS={mac_addr}\n")
 
           repo = os.environ["REPO"]
           branch = os.environ["BRANCH"]
+          os.makedirs("logos", exist_ok=True)
 
+          # 2. Fetch iptv-org database (channels & logos)
+          def fetch_json(url):
+              req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
+              with urllib.request.urlopen(req, timeout=30) as resp:
+                  return json.loads(resp.read().decode("utf-8"))
+
+          print("Fetching channel & logo metadata...")
+          channels_data = fetch_json("https://iptv-org.github.io/api/channels.json")
+          logos_data = fetch_json("https://iptv-org.github.io/api/logos.json")
+
+          # Map channel_id -> best logo URL (prefer PNG > JPG > WEBP > others)
+          logos_by_id = {}
+          fmt_priority = {"PNG": 0, "JPEG": 1, "JPG": 1, "WEBP": 2}
+          for item in logos_data:
+              cid = item.get("channel")
+              lurl = item.get("url")
+              if not cid or not lurl:
+                  continue
+              fmt = (item.get("format") or "").upper()
+              score = fmt_priority.get(fmt, 3) + (0 if item.get("in_use", True) else 10)
+              if cid not in logos_by_id or score < logos_by_id[cid][0]:
+                  logos_by_id[cid] = (score, lurl)
+
+          def normalize_name(name):
+              s = name.lower()
+              s = re.sub(r"[_\-]+", " ", s)
+              s = re.sub(r"\b(uhd|fhd|hd|sd|4k|8k|hevc|h265)\b", " ", s)
+              s = re.sub(r"[^a-z0-9\s]", " ", s)
+              return " ".join(s.split())
+
+          def sorted_tokens(s):
+              return " ".join(sorted(s.split()))
+
+          # Build fast lookup index
+          exact_index = {}
+          channel_records = []
+          for ch in channels_data:
+              cid = ch.get("id", "")
+              cname = ch.get("name", "")
+              cats = ch.get("categories") or []
+              has_logo = cid in logos_by_id
+              rec = (cid, cname, cats, has_logo)
+              channel_records.append(rec)
+
+              for candidate in [cname] + (ch.get("alt_names") or []):
+                  norm = normalize_name(candidate)
+                  if norm and (norm not in exact_index or (has_logo and not exact_index[norm][3])):
+                      exact_index[norm] = rec
+
+          def find_channel_match(stem):
+              norm_query = normalize_name(stem)
+              if not norm_query:
+                  return None
+              if norm_query in exact_index:
+                  return exact_index[norm_query]
+
+              q_sorted = sorted_tokens(norm_query)
+              best_rec = None
+              best_score = 0.0
+              for rec in channel_records:
+                  norm_cand = normalize_name(rec[1])
+                  if not norm_cand:
+                      continue
+                  # Compare direct and token-sorted similarity
+                  s1 = difflib.SequenceMatcher(None, norm_query, norm_cand).ratio()
+                  s2 = difflib.SequenceMatcher(None, q_sorted, sorted_tokens(norm_cand)).ratio()
+                  score = max(s1, s2 * 0.98)
+                  if rec[3]:  # small bonus if it has a logo
+                      score += 0.02
+                  if score > best_score:
+                      best_score = score
+                      best_rec = rec
+
+              return best_rec if best_score >= 0.78 else None
+
+          def guess_category(name_str, db_cats):
+              if db_cats:
+                  return db_cats[0].capitalize()
+              low = name_str.lower()
+              if any(k in low for k in ["sport", "cricket", "football", "soccer", "espn", "ten ", "sony six", "t sports", "gtv", "willow", "fox sports", "bein", "dazn"]):
+                  return "Sports"
+              if any(k in low for k in ["news", "bbc", "cnn", "jazeera", "somoy", "jamuna", "ekattor", "independent", "dbc", "news24", "71"]):
+                  return "News"
+              if any(k in low for k in ["movie", "cinema", "hbo", "action", "flix", "filmy", "star gold", "zee cinema", "sony max"]):
+                  return "Movies"
+              if any(k in low for k in ["kids", "cartoon", "nick", "disney", "pogo", "hungama", "sonic", "duronto"]):
+                  return "Kids"
+              if any(k in low for k in ["music", "mtv", "vh1", "9xm", "gaan", "sangeet"]):
+                  return "Music"
+              if any(k in low for k in ["discovery", "nat geo", "national geographic", "animal planet", "history", "tlc"]):
+                  return "Documentary"
+              if any(k in low for k in ["bangla", "bd", "ntv", "rtv", "atn", "channel i", "maasranga", "boishakhi", "ekushey", "desh tv"]):
+                  return "Bangla"
+              return "Entertainment"
+
+          def find_or_download_logo(stem, channel_id):
+              # Check if user already placed a logo in logos/<stem>.*
+              existing = glob.glob(f"logos/{stem}.*")
+              if existing:
+                  return existing[0]
+
+              if not channel_id or channel_id not in logos_by_id:
+                  return ""
+
+              logo_url = logos_by_id[channel_id][1]
+              try:
+                  req = urllib.request.Request(logo_url, headers={"User-Agent": "Mozilla/5.0"})
+                  with urllib.request.urlopen(req, timeout=20) as resp:
+                      data = resp.read()
+                      ctype = resp.headers.get("Content-Type", "").lower()
+
+                  ext = os.path.splitext(urlparse(logo_url).path)[1].lower()
+                  if ext not in [".png", ".jpg", ".jpeg", ".webp", ".svg"]:
+                      if "png" in ctype:
+                          ext = ".png"
+                      elif "jpeg" in ctype or "jpg" in ctype:
+                          ext = ".jpg"
+                      elif "webp" in ctype:
+                          ext = ".webp"
+                      elif "svg" in ctype:
+                          ext = ".svg"
+                      else:
+                          ext = ".png"
+
+                  local_path = f"logos/{stem}{ext}"
+                  with open(local_path, "wb") as lf:
+                      lf.write(data)
+                  print(f"Downloaded logo for {stem}: {local_path}")
+                  return local_path
+              except Exception as e:
+                  print(f"Failed logo download for {stem} ({logo_url}): {e}")
+                  return ""
+
+          # 3. Process all .m3u8 files and collect playlist items
           m3u8_files = sorted(glob.glob("*.m3u8"))
-          playlist_lines = ["#EXTM3U"]
+          playlist_entries = []
 
           for filename in m3u8_files:
               with open(filename, "r", encoding="utf-8") as f:
@@ -98,10 +235,35 @@ jobs:
               with open(filename, "w", encoding="utf-8") as f:
                   f.write("\n".join(updated_lines) + "\n")
 
-              channel_name = os.path.splitext(filename)[0].replace("_", " ")
-              raw_url = f"https://raw.githubusercontent.com/{repo}/refs/heads/{branch}/{quote(filename)}"
-              playlist_lines.append(f"#EXTINF:-1,{channel_name}")
-              playlist_lines.append(raw_url)
+              stem = os.path.splitext(filename)[0]
+              display_name = stem.replace("_", " ")
+
+              match = find_channel_match(stem)
+              tvg_id = match[0] if match else stem
+              db_cats = match[2] if match else []
+              group_title = guess_category(display_name, db_cats)
+
+              logo_local_path = find_or_download_logo(stem, match[0] if match else None)
+              logo_raw_url = (
+                  f"https://raw.githubusercontent.com/{repo}/refs/heads/{branch}/{quote(logo_local_path)}"
+                  if logo_local_path
+                  else ""
+              )
+              stream_raw_url = f"https://raw.githubusercontent.com/{repo}/refs/heads/{branch}/{quote(filename)}"
+
+              playlist_entries.append((group_title, display_name, tvg_id, logo_raw_url, stream_raw_url))
+
+          # Sort playlist neatly by Group Category, then Channel Name
+          playlist_entries.sort(key=lambda x: (x[0], x[1]))
+
+          playlist_lines = ["#EXTM3U"]
+          for group_title, display_name, tvg_id, logo_raw_url, stream_raw_url in playlist_entries:
+              extinf = (
+                  f'#EXTINF:-1 tvg-id="{tvg_id}" tvg-name="{display_name}" '
+                  f'tvg-logo="{logo_raw_url}" group-title="{group_title}",{display_name}'
+              )
+              playlist_lines.append(extinf)
+              playlist_lines.append(stream_raw_url)
 
           with open("playlist.m3u", "w", encoding="utf-8") as f:
               f.write("\n".join(playlist_lines) + "\n")
@@ -111,11 +273,11 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add config.txt playlist.m3u
+          git add config.txt playlist.m3u logos/
           compgen -G "*.m3u8" > /dev/null && git add *.m3u8
           if git diff --staged --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Auto-update MAC/URL and rebuild playlist.m3u [skip ci]"
+            git commit -m "Auto-update streams, logos and rebuild playlist.m3u [skip ci]"
             git push
           fi
