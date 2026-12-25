@@ -248,33 +248,99 @@ jobs:
 
           def guess_category(name_str, db_cats):
               low = name_str.lower()
-              # Force Entertainment for Star Bharat, Star Plus & similar channels
+
+              def match_kw(words):
+                  return any(re.search(rf"\b{w}\b", low) for w in words)
+
+              # 1. Sports (highest priority)
+              if match_kw([
+                  r"sports?", r"cricket", r"football", r"soccer", r"espn", r"willow",
+                  r"bein", r"dazn", r"ten\s*[1-5]", r"ten\s*cricket", r"ten\s*sports?",
+                  r"sony\s*ten", r"geo\s*super", r"eurosport", r"supersport",
+                  r"setanta", r"ufc", r"wwe", r"nba", r"nfl", r"nhl", r"mlb",
+                  r"f1", r"formula\s*1", r"golf", r"tennis", r"racing", r"arena"
+              ]) or any(k in low for k in [
+                  "tnt sport", "bt sport", "fox sport", "star sport", "t sport",
+                  "premier sport", "optus sport", "stan sport"
+              ]):
+                  return "Sports"
+
+              # 2. Movies (checked BEFORE Entertainment so Colors Cineplex, Star Gold, etc. go to Movies)
+              if "news" not in low and (match_kw([
+                  r"movies?", r"cinema", r"cineplex", r"hbo", r"cinemax", r"flix",
+                  r"filmy", r"bollywood", r"hollywood", r"mnx", r"showtime", r"starz",
+                  r"paramount", r"amc", r"tcm", r"talkies", r"action", r"pictures?",
+                  r"goldmines", r"romedy"
+              ]) or any(k in low for k in [
+                  "star gold", "sony max", "sony pix", "sony wah",
+                  "zee classic", "zee cinema", "b4u movies", "b4u kadak", "utv"
+              ])):
+                  return "Movies"
+
+              # 3. Kids
+              if match_kw([
+                  r"kids", r"cartoon", r"nick", r"nickelodeon", r"disney", r"pogo",
+                  r"hungama", r"sonic", r"duronto", r"boomerang", r"cbeebies", r"cbbc",
+                  r"animax", r"toons?"
+              ]):
+                  return "Kids"
+
+              # 4. Documentary
+              if match_kw([
+                  r"discovery", r"nat\s*geo", r"national geographic", r"animal planet",
+                  r"history", r"tlc", r"wildlife", r"science"
+              ]):
+                  return "Documentary"
+
+              # 5. Music
+              if match_kw([
+                  r"music", r"mtv", r"vh1", r"9xm", r"gaan", r"sangeet", r"zing", r"mastii?i?"
+              ]):
+                  return "Music"
+
+              # 6. News
+              if match_kw([
+                  r"news", r"bbc", r"cnn", r"al\s*jazeera", r"somoy", r"jamuna",
+                  r"ekattor", r"independent", r"dbc", r"news24", r"71", r"aaj\s*tak",
+                  r"abp", r"ndtv", r"republic", r"wion", r"cnbc", r"bloomberg", r"euronews"
+              ]):
+                  return "News"
+
+              # 7. Explicit Entertainment overrides (Star Bharat, Star Plus, etc.)
               if any(k in low for k in [
                   "star bharat", "star plus", "starplus", "star jalsha",
                   "star utsav", "zee tv", "zee bangla", "colors",
-                  "sony sab", "sony pal", "&tv", "dangal"
-              ]) and "news" not in low:
+                  "sony sab", "sony pal", "sony tv", "sony entertainment",
+                  "&tv", "dangal", "shemaroo"
+              ]):
                   return "Entertainment"
 
+              # 8. Database categories (from iptv-org)
               if db_cats:
-                  if db_cats[0].lower() == "news" and len(db_cats) > 1 and "news" not in low:
-                      return db_cats[1].capitalize()
-                  return db_cats[0].capitalize()
+                  cats_low = [c.lower() for c in db_cats]
+                  if "sports" in cats_low:
+                      return "Sports"
+                  if "movies" in cats_low:
+                      return "Movies"
+                  if "kids" in cats_low or "animation" in cats_low:
+                      return "Kids"
+                  if "documentary" in cats_low:
+                      return "Documentary"
+                  if "music" in cats_low:
+                      return "Music"
+                  if cats_low[0] == "news" and len(cats_low) > 1:
+                      return cats_low[1].capitalize()
+                  if cats_low[0] != "general":
+                      return cats_low[0].capitalize()
 
-              if any(k in low for k in ["sport", "cricket", "football", "soccer", "espn", "ten ", "sony six", "t sports", "gtv", "willow", "fox sports", "bein", "dazn"]):
-                  return "Sports"
-              if any(k in low for k in ["news", "bbc", "cnn", "jazeera", "somoy", "jamuna", "ekattor", "independent", "dbc", "news24", "71"]):
-                  return "News"
-              if any(k in low for k in ["movie", "cinema", "hbo", "action", "flix", "filmy", "star gold", "zee cinema", "sony max"]):
-                  return "Movies"
-              if any(k in low for k in ["kids", "cartoon", "nick", "disney", "pogo", "hungama", "sonic", "duronto"]):
-                  return "Kids"
-              if any(k in low for k in ["music", "mtv", "vh1", "9xm", "gaan", "sangeet"]):
-                  return "Music"
-              if any(k in low for k in ["discovery", "nat geo", "national geographic", "animal planet", "history", "tlc", "animal"]):
-                  return "Documentary"
-              if any(k in low for k in ["bangla", "bd", "ntv", "rtv", "atn", "channel i", "maasranga", "boishakhi", "ekushey", "desh tv"]):
+              # 9. Bangla channels fallback
+              if match_kw([
+                  r"bangla", r"ntv", r"rtv", r"atn", r"channel\s*i", r"maasranga",
+                  r"boishakhi", r"ekushey", r"desh\s*tv", r"banglavision", r"asian\s*tv",
+                  r"sa\s*tv", r"mohona", r"bijoy", r"mytv"
+              ]):
                   return "Bangla"
+
               return "Entertainment"
 
           def get_or_download_logo(stem, match, used_tier2):
